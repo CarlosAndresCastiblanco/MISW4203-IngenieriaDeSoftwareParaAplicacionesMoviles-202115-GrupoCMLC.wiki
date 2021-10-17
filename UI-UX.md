@@ -1,6 +1,6 @@
 ## Diseño UI y Mockups
 
-
+![image](https://user-images.githubusercontent.com/78576562/137606767-5ddb37f6-c6fb-43d1-8cc9-d13636461045.png)
 
 ## Diseño de UX y navegación
 
