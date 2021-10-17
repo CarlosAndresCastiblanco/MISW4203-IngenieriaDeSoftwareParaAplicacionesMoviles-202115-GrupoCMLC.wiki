@@ -1,6 +1,6 @@
 ## Inception
 * [Acta de Reunión Semana 1](Acta1)
-* [Backlog](Backlog)
+* [Backlog General](Backlog)
 * [Planning Sprints](PlanningTotal)
 * [GUI Aplicación](GUI)
 * [Retrospectiva Inception](Retro0)
