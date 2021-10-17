@@ -2,7 +2,7 @@
 * [Acta de Reunión Semana 1](Acta1)
 * [Backlog General](Backlog)
 * [Planning Sprints](PlanningTotal)
-* [GUI Aplicación](GUI)
+* [Diseño UI/UX](UI-UX)
 * [Retrospectiva Inception](Retro0)
 -----------
 ## Sprint 1
