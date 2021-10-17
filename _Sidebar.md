@@ -2,7 +2,7 @@
 * [Acta de Reunión Semana 1](Acta1)
 * [Backlog General](Backlog)
 * [Planning Sprints](PlanningTotal)
-* [Diseño UI/UX](UI-UX)
+* [Diseño UI/UX](https://www.figma.com/proto/T4XIZSCfU9H2EX1WXK3Cvm/Entrega?node-id=8%3A83&scaling=scale-down&page-id=0%3A1&starting-point-node-id=8%3A83)
 * [Retrospectiva Inception](Retro0)
 -----------
 ## Sprint 1
