@@ -1,0 +1,1 @@
+# [Registro de Equipo y Contrato - Aplicaciones Moviles.pdf](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/files/7377224/Registro.de.Equipo.-.Aplicaciones.Moviles.pdf)
