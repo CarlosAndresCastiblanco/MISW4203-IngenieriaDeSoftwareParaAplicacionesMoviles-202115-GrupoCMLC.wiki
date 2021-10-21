@@ -11,9 +11,23 @@
 | Luis Alberto Castillo Bello | l.castillo1@uniandes.edu.co  |
 
 ___________________________________________
-
 ## Contexto
 
 La aplicación móvil de Vinilos será un nuevo productor que permitirá a sus usuarios interactuar con toda un comunidad fanática de los clásicos de ayer cuya presentación era por medio de los discos negros de Vinilo. 
 
 En Vinilos se podrán consultar todos los álbumes creados por la comunidad. Los usuarios podrán crear los álbumes y tracks para que la comunidad los pueda visualizar y comentar de acuerdo al gusto de cada uno. Cada uno de los coleccionistas tendrán asociados a ellos sus álbumes y tracks favoritos.
+
+___________________________________________
+## README Proyecto
+
+En esta sección se explicará como se organizó el repositorio de Github y en que lugar se tiene la documentación necesaria para entender el proceso del proyecto.
+
+### Tablero Kanban
+
+En la sección "Projects" del repositorio se ha establecido el tablero donde se podrán observar las historias de usuario que se irán desarrollando a lo largo del proyecto. Se han establecido 8 historias de usuario para los tres Sprints establecidos y se han etiquetado por milestones. A continuación la organización por milestones:
+
+| Milestone                      | Historias de Usuario             | Sprint   |
+|-----------------------------|-----------------------------|---------------------|
+| Sprint 1 | HU01 - Consultar catálogo de álbumes <br/> HU02 - Consultar la información detallada de un álbum | 1 |
+| Sprint 2 | HU07 - Crear un álbum <br/> HU05 - Consultar listado de coleccionistas <br/> HU06 - Consultar la información detallada de coleccionista| 2 |
+| Sprint 3 | HU03 - Consultar el listado de artistas. <br/> HU04 - Consultar la información detallada de un artista. <br/> HU09 - Comentar un álbum| 3 |
