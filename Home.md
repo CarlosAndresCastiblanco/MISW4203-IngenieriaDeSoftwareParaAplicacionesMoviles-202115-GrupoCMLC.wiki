@@ -21,8 +21,11 @@ ___________________________________________
 ## README Proyecto
 
 En esta sección se explicará como se organizó el repositorio de Github y en que lugar se tiene la documentación necesaria para entender el proceso del proyecto.
+
 ### Planeación Sprints del Proyecto
 En el siguiente enlace se encuentra organizados las tres iteraciones del proyecto Vinilos. En cada iteración se podrán observar las historias de usuario (HU) planeadas para cada Sprint, con su puntuación respectiva y con las tareas estimadas en el Inception del proyecto. Adicionalmente, se puede ingresar por cada historia para observar su descripción, criterios de aceptación y los mockups respectivos a cada HU.
+
+* [Planning por Sprints](Planning-Vinilos)
 
 ### Tablero Kanban
 
