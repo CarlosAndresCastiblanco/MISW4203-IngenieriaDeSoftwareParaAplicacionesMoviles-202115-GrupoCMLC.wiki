@@ -29,7 +29,7 @@ En el siguiente enlace se encuentra organizados las tres iteraciones del proyect
 
 ### Tablero Kanban
 
-En la sección "Projects" del repositorio se ha establecido el tablero donde se podrán observar las historias de usuario que se irán desarrollando a lo largo del proyecto. Se han establecido 8 historias de usuario para los tres Sprints establecidos y se han etiquetado por milestones. A continuación la organización por milestones:
+En la sección "Projects" del repositorio se ha establecido el tablero donde se podrán observar las historias de usuario que se irán desarrollando a lo largo del proyecto. Se han establecido 8 historias de usuario para los tres Sprints establecidos y se han etiquetado por milestones, así como se han asignado las historias a un integrante del grupo en específico. A continuación la organización por milestones:
 
 | Milestone                      | Historias de Usuario             | Sprint   |
 |-----------------------------|-----------------------------|---------------------|
