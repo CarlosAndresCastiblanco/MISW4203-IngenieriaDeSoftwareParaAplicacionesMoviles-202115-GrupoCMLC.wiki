@@ -1,6 +1,7 @@
 * [README Proyecto](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/wiki#readme-proyecto)
 ## Inception
 * [Acta de Reunión Semana 1](Acta1)
+* [Acta de Reunión Semana 2](Acta2)
 * [Contrato y Acuerdos de trabajo](Contrato)
 * [Backlog General](Backlog)
 * [Planning Sprints](Planning-Vinilos)
