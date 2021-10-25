@@ -12,4 +12,4 @@
 1. Crear activity del componente con sus respectivas acciones.
 2. Crear interfaz gráfica del componente.
 3. Configurar Service Adapter para componente.
-4. Pruebas unitarias.|
+4. Pruebas unitarias. |
