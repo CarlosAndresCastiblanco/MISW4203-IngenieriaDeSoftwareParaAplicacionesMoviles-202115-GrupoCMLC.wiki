@@ -8,7 +8,8 @@
 2. Crear interfaz gráfica del componente.
 3. Configurar Service Adapter para componente.
 4. Pruebas unitarias. |
-|[HU02](HU02) |	Consultar la información detallada de un álbum|	Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él.| 5 | 1. Crear activity del componente con sus respectivas acciones.
+|[HU02](HU02) |	Consultar la información detallada de un álbum|	Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él.| 5 |
+1. Crear activity del componente con sus respectivas acciones.
 2. Crear interfaz gráfica del componente.
 3. Configurar Service Adapter para componente.
 4. Pruebas unitarias. |
