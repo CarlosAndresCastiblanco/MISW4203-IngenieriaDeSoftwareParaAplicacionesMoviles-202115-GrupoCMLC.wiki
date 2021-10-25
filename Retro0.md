@@ -1,7 +1,7 @@
 | **DROP**                        | **ADD**                        |
 |-----------------------------|-----------------------------|
 | 1. Luis Castillo: La coordinaación para delegar tareas y tener clara las fechas de entrega individual | 1. Carlos Castiblanco: Mejorar la comunicación tempranamente para apoyar la coordinación y entrega de tareas |
-| 2. Cristian Arango: Trabajo individual de las funcionalidades y aumento de sesiones de pair programming | 2. Marco Duran: Conocimiento en el leguaje de programación y las herramientas de IC |
+| 2. Cristian Arango: Trabajo individual de las funcionalidades y aumento de sesiones de pair programming | 2. Marco Duran: Conocimiento en el leguaje de programación y las herramientas de testing |
 
 | **KEEP**                        | **IMPROVE**                     |
 |-----------------------------|-----------------------------|
