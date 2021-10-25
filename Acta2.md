@@ -2,7 +2,7 @@
 
  
 
-Siendo las 7:30pm del día Lunes 12 de octubre de 2021 se da inicio a la sesión virtual en grupo con los integrantes: Marco Durán, Cristian Arango, Carlos Castiblanco y Luis Castillo por medio de la plataforma Zoom. 
+Siendo las 7:30pm del día Martes 19 de octubre de 2021 se da inicio a la sesión virtual en grupo con los integrantes: Marco Durán, Cristian Arango, Carlos Castiblanco y Luis Castillo por medio de la plataforma Zoom. 
 
 Objetivo General: Coordinar y sincronizar el equipo respecto al “inception” de la iteración 1 
  
