@@ -4,49 +4,32 @@
 
 Siendo las 7:30pm del día Martes 19 de octubre de 2021 se da inicio a la sesión virtual en grupo con los integrantes: Marco Durán, Cristian Arango, Carlos Castiblanco y Luis Castillo por medio de la plataforma Zoom. 
 
-Objetivo General: Coordinar y sincronizar el equipo respecto al “inception” de la iteración 1 
+Objetivo General: Coordinar y sincronizar el equipo respecto a las sugerencias del “inception” de la iteración 1 
  
 ## Puntos de la agenda: 
 
-* Conformación formal del equipo y definición de acuerdos de trabajo. 
+* Distribución de refinamiento de las historias de usuario. 
 
-* Seleccionar cuales historias de usuario harán parte del MVP y para el total de la primera iteración. 
+* Documentación de las historias de usuario. 
 
-* Asignar las historias de usuario a los integrantes 
+* Asignación de Milestones sobre los Sprint 
 
-* Estimar historias de usuario y definir subtareas 
-
-* Crear la documentación requerida en la wiki del repositorio 
-
-* Cada iteración/sprint tiene su respectiva tabla 
-
-* Descripción del backlog con las Historias de Usuario 
-
-* Crear la pizarra kanban con las columnas requeridas 
-
-* Definición de los diseños UI para las 8 Historias de Usuario 
-
-* Diseño del prototipo UI/UX navegable 
+* Puntuación de las Historias de Usuario
 
 
-La sesión se desarrolló de forma organizada y cumpliendo con cada uno de los puntos acordados. 
+La sesión se desarrolló de forma organizada y cumpliendo con cada uno de los puntos acordados.  
+
+*  Se realiza el planing y asignación de puntos de historias de usuario
  
 
-* Se establece como herramienta de diseño colaborativa para los prototipos UI/UX “Figma” 
-
-* Se crea el repositorio y dentro de este la wiki y el proyecto que contiene la pizarra kanban 
-
-*  Se seleccionan, estiman, asignan las HU con sus respectivas subtareas a cada integrante  
- 
-
-Quedando pendientes los siguientes entregables con fecha limite a Sábado 16 de Octubre: 
+Quedando pendientes los siguientes entregables con fecha limite a Sábado 23 de Octubre: 
 
 | Actividad | Estado | Responsable | 
 |---------|--------|--------|
-| Definición de prototipos UI/UX para el modulo Album | Finalizado | Cristian Arango |
-| Definición de prototipos UI/UX para el modulo Artistas | Finalizado | Carlos Castiblanco |
-| Definición de prototipos UI/UX para el modulo Coleccionistas | Finalizado | Luis Castillo |
-| Complementar documentación Wiki | Finalizado | Marco Durán |
+| Refinamiento Historias de Usuario HU09-HU07 | Finalizado | Cristian Arango |
+| Refinamiento Historias de Usuario HU03-HU04 | Finalizado | Carlos Castiblanco |
+| Refinamiento Historias de Usuario HU01-HU02 | Finalizado | Luis Castillo |
+| Refinamiento Historias de Usuario HU05-HU06 | Finalizado | Marco Durán |
 
 
 Siendo las 8.40pm se da cierra a la sesión. 
