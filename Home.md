@@ -25,6 +25,12 @@ En esta sección se explicará como se organizó el repositorio de Github y en q
 ### Planeación Sprints del Proyecto
 En el siguiente enlace se encuentra organizados las tres iteraciones del proyecto Vinilos. En cada iteración se podrán observar las historias de usuario (HU) planeadas para cada Sprint, con su puntuación respectiva y con las tareas estimadas en el Inception del proyecto. Adicionalmente, se puede ingresar por cada historia para observar su descripción, criterios de aceptación y los mockups respectivos a cada HU.
 
+**Para realizar la puntuación de historias de usuario se utilizo la herramienta:**
+
+Se realiza la puntuación por medio de series Fibonacci
+
+* [Planing Poker](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwjJ9rPEwOTzAhWPCSsKHaLyCT8YABAAGgJzZg&ae=2&ei=6BR2YduiHIvM1sQPveKTuAc&ohost=www.google.com&cid=CAESQOD22qKIrzrhpmvhpBxGw3ERrgAup2K_9XjOJUv6FN0cukAL_PVwlUU02GlCtzfRdPSAGvzcWPEQAx-Vk-GCbIA&sig=AOD64_0c3Aoy0GJ06cvFvW5KKZ0NpWeNKA&q&sqi=2&adurl&ved=2ahUKEwjbtqDEwOTzAhULppUCHT3xBHcQ0Qx6BAgCEAE)
+
 * [Planning por Sprints](Planning-Vinilos)
 
 ### Tablero Kanban
