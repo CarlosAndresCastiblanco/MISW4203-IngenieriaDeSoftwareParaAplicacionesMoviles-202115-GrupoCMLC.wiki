@@ -3,5 +3,5 @@
 | **Aspectos a Mejorar**                        | **Accionables**                        |
 |-----------------------------|-----------------------------|
 | Comunicación temprana |  Mejorar la comunicación para alinear y coordinar las responsabilidades/tareas en una fecha limite |
-| Análisis de código| Al realizar la integración del backend con el frontend se encontraron varias dificultades ya que no se analizó a fondo y detalladamente el proceso de integración de las funcionalidades, se podría mejorar el código con sesiones de pair programming |
+| Técnicas de organización para el proyecto | Aplicar las tácticas agiles adquiridas para el proyecto con el fin de estimar, y priorizar actividades entre sprints |
 | Curva de aprendizaje en tecnologías | Realizar semanalmente sesiones de pair programing con el fin de solventar impedimentos y avanzar en los desarrollos |
