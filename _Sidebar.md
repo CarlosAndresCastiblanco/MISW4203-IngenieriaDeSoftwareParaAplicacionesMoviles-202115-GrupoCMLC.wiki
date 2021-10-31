@@ -2,7 +2,6 @@
 ## Inception
 * [Acta de Reunión Semana 1](Acta1)
 * [Acta de Reunión Semana 2](Acta2)
-* [Acta de Reunión Semana 3](Acta3)
 * [Contrato y Acuerdos de trabajo](Contrato)
 * [Backlog General](Backlog)
 * [Planning Sprints](Planning-Vinilos)
@@ -10,7 +9,7 @@
 * [Retrospectiva Inception](Retro0)
 -----------
 ## Sprint 1
-
+* [Acta de Reunión Semana 3](Acta3)
 * [Planning](Plan1)
 * [Review](Rev1)
 * [Retrospectiva](Retro1)
