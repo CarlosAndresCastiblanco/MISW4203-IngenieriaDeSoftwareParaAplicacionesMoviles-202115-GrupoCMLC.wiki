@@ -1,8 +1,6 @@
 # Acta de Reunión 
 
- 
-
-Siendo las 8:00pm del día Lunes25 de octubre de 2021 se da inicio a la sesión virtual en grupo con los integrantes: Marco Durán, Cristian Arango, Carlos Castiblanco y Luis Castillo por medio de la plataforma Zoom. 
+Siendo las 8:00 pm del día Lunes 25 de octubre de 2021 se da inicio a la sesión virtual en grupo con los integrantes: Marco Durán, Cristian Arango, Carlos Castiblanco y Luis Castillo por medio de la plataforma Zoom. 
 
 Objetivo General: Coordinar y sincronizar el equipo respecto a los entregables de la semana, retro-inception + coevaluacion + iteracion1
  
@@ -20,7 +18,7 @@ Objetivo General: Coordinar y sincronizar el equipo respecto a los entregables d
 La sesión se desarrolló de forma organizada y cumpliendo con cada uno de los puntos acordados.  
  
 
-Quedando pendientes los siguientes entregables con fecha limite a Sábado 23 de Octubre: 
+Quedando pendientes los siguientes entregables con fecha limite a Sábado 30 de Octubre: 
 
 | Actividad | Estado | Responsable | 
 |---------|--------|--------|
