@@ -1,4 +1,4 @@
-#Entrega iteración 1
+# Entrega iteración 1
 
 ## Historias de usuario seleccionadas:
 
