@@ -1,5 +1,8 @@
 * [README Proyecto](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/wiki#readme-proyecto)
-
+----------
+## Entregas
+* [Entrega Iteración 1](Iteracion1)
+----------
 ## Inception
 * [Acta de Reunión Semana 1](Acta1)
 * [Acta de Reunión Semana 2](Acta2)
@@ -15,7 +18,6 @@
 * [Planning](Plan1)
 * [Review](Rev1)
 * [Retrospectiva](Retro1)
-* [Entrega Iteración 1](Iteracion1)
 -----------
 ## Sprint 2
 
