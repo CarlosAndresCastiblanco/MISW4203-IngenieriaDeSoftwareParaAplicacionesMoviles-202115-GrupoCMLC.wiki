@@ -1,5 +1,5 @@
 * [README Proyecto](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/wiki#readme-proyecto)
-* [Diagramas de Arquitectura](Arquitectura)
+
 ## Inception
 * [Acta de Reunión Semana 1](Acta1)
 * [Acta de Reunión Semana 2](Acta2)
