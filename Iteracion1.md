@@ -2,7 +2,7 @@
 
 ## Historias de usuario seleccionadas:
 
-- [HUO1 - Listar Albumes](HU01)
+- [HU01 - Listar Albumes](HU01)
 - [HU02 - Detalles de Album](HU02)
 
 ## Estrategia de pruebas
