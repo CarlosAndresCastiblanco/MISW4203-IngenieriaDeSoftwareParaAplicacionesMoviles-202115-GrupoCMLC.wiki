@@ -29,6 +29,9 @@
 Descargar el installer VinilosAppV1.APK [Aqui](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/tree/feature/refactorJetpack/app/release)
 
 
+![HU01-Listar Albumes](https://user-images.githubusercontent.com/78576562/140656425-13acc4f5-0115-491f-995a-6063a9317c4e.png)
+![HU02-Detalle de Album](https://user-images.githubusercontent.com/78576562/140656427-659ef27c-9f26-4dc4-abb4-2aec1649c3e1.png)
+
 
 
  
