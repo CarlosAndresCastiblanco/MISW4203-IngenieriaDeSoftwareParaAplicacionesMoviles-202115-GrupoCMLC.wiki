@@ -2,8 +2,8 @@
 
 ## Historias de usuario seleccionadas:
 
-[HUO1 - Listar Albumes]()
-[HU02 - Detalles de Album]()
+- [HUO1 - Listar Albumes](HU01)
+- [HU02 - Detalles de Album](HU02)
 
 ## Estrategia de pruebas
 
@@ -15,11 +15,18 @@
 
 ## Diseño arquitectónico
 
-(...)
+
+#### Diagrama de arquitectura componentes aplicación vinilos
+
+![Vinilos](https://user-images.githubusercontent.com/78576562/140654857-68258175-72b5-478b-ae57-4d68e0f5a382.png)
+
+#### Diagrama de arquitectura componentes jetpack/android
+
+![Arquitectura de Desarrollo Jetpack](https://user-images.githubusercontent.com/78576562/140654825-972a09e1-cb86-400a-9e3d-f7009b51762e.png)
 
 ## Vinilos App Installer (APK)
 
-Descargar el installer VinilosAppV1.APK [Aqui]()
+Descargar el installer VinilosAppV1.APK [Aqui](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/tree/feature/refactorJetpack/app/release)
 
 
 
