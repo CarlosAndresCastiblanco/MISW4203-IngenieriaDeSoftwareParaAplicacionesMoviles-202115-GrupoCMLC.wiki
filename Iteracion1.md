@@ -1,5 +1,7 @@
 # Entrega iteración 1
 
+[Acta de Reunión Semana 4](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/wiki/Acta4)
+
 ## Historias de usuario seleccionadas:
 
 - [HU01 - Listar Albumes](HU01)
