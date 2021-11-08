@@ -16,6 +16,7 @@
 * [Acta de Reunión Semana 3](Acta3)
 * [Acta de Reunión Semana 4](Acta4)
 * [Planning](Plan1)
+* [Estrategia de Pruebas](Pruebas1)
 * [Review](Rev1)
 * [Retrospectiva](Retro1)
 -----------
