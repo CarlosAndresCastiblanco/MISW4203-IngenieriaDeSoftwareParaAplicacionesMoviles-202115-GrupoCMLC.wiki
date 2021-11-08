@@ -9,11 +9,12 @@
 
 ## Estrategia de pruebas
 
-### [Documento de Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/ma_duran13_uniandes_edu_co/EfKe97tutlpBk4S5yzbHqrEB1W3xqDOF1x4yxYIQQ5aSTw?e=eqixId)
+### <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/l_castillo1_uniandes_edu_co/EdO1lzuNTUJAtdz9eL05IJkBL5h0HykCD7hyu4jdKwiBqQ?e=ebhbb3" target="_blank">Documento de Estrategia de Pruebas</a>
+
 
 ## Evidencia de Ejecución Pruebas E2E Automatizadas 
 
-### [Video Ejecución Pruebas e2e](https://uniandes-my.sharepoint.com/:v:/g/personal/l_castillo1_uniandes_edu_co/EdO1lzuNTUJAtdz9eL05IJkBL5h0HykCD7hyu4jdKwiBqQ?e=ebhbb3)
+###  <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/l_castillo1_uniandes_edu_co/EdO1lzuNTUJAtdz9eL05IJkBL5h0HykCD7hyu4jdKwiBqQ?e=ebhbb3" target="_blank">Video Ejecución Pruebas e2e</a>
 ## Diseño arquitectónico
 
 #### Diagrama de arquitectura componentes aplicación vinilos
