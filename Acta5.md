@@ -6,6 +6,8 @@ Objetivo General: Coordinar y sincronizar el equipo respecto a los entregables d
  
 ## Puntos de la agenda: 
 
+* Desarrollo de la retrospectiva de la iteración 1
+
 * Revisión de arquitectura del proyecto y dependencias para la iteracion 2
 
 * Refactoring usando compose jetpack
@@ -30,4 +32,4 @@ Quedando pendientes los siguientes entregables con fecha limite a Sábado 30 de 
 | Entrega de iteración 2 | En Curso| Todos |
 
 
-Siendo las 8.30 pm se da cierra a la sesión. 
+Siendo las 9.12 pm se da cierra a la sesión. 
