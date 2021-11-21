@@ -10,7 +10,7 @@
 
 ## Estrategia de pruebas
 
-### <a href="https://uniandes-my.sharepoint.com/:w:/g/personal/ma_duran13_uniandes_edu_co/EfKe97tutlpBk4S5yzbHqrEB1W3xqDOF1x4yxYIQQ5aSTw?e=MrC69b" target="_blank">Documento de Estrategia de Pruebas</a>
+### <a href="https://uniandes-my.sharepoint.com/:w:/g/personal/ma_duran13_uniandes_edu_co/EfKe97tutlpBk4S5yzbHqrEBLhRk8H4tx8VelIQgeUkRow?e=PiRviL" target="_blank">Documento de Estrategia de Pruebas</a>
 
 
 ## Evidencia de Ejecución Pruebas E2E Automatizadas 
