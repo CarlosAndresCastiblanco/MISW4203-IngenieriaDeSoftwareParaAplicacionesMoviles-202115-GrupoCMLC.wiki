@@ -2,6 +2,7 @@
 ----------
 ## Entregas
 * [Entrega Iteración 1](Iteracion1)
+* [Entrega Iteración 2](Iteracion2)
 ----------
 ## Inception
 * [Acta de Reunión Semana 1](Acta1)
@@ -22,7 +23,9 @@
 -----------
 ## Sprint 2
 * [Acta de Reunión Semana 5](Acta5)
+* [Acta de Reunión Semana 6](Acta6)
 * [Planning](Plan2)
+* [Estrategia de Pruebas](Pruebas2)
 * [Review](Rev2)
 * [Retrospectiva](Retro2)
 -----------
