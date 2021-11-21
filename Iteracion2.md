@@ -20,7 +20,7 @@
 
 #### Diagrama de arquitectura componentes aplicación vinilos
 
-<img src="https://user-images.githubusercontent.com/78576562/140654857-68258175-72b5-478b-ae57-4d68e0f5a382.png"  width="500" />
+<img src="https://user-images.githubusercontent.com/78576562/142772378-a7fe1d94-e9bc-4d1a-9756-ceedee50e549.jpg"  width="500" />
 
 #### Diagrama de arquitectura componentes jetpack/android
 
