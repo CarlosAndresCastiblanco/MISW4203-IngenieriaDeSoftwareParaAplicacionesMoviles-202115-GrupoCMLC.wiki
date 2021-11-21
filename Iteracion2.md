@@ -4,9 +4,9 @@
 
 ## Historias de usuario seleccionadas:
 
-- [HU05 - Listar Albumes](HU05)
-- [HU06 - Detalles de Album](HU06)
-- [HU07 - Detalles de Album](HU07)
+- [HU05 - Listar Coleccionistas](HU05)
+- [HU06 - Consultar detalle de Coleccionista](HU06)
+- [HU07 - Crear Álbum](HU07)
 
 ## Estrategia de pruebas
 
