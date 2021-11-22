@@ -41,6 +41,9 @@ Por lo cual en base a lo anterior hubiera sido más exacto estimar la HU base co
 
 ## Micro-Optimizaciones
 
+Por medio de la herramienta de IntelliJ -> Analyze -> Inspect Code se detectaron y ajustaron los issues más relevante en temas de optimización.
+En el branch [feature/micro-optimizations](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/commit/e5689907081716d45ce4f0507e3847158403ed52) se puede ver a detalle cada uno de estos.
+
 ## Reporte de perfilamiento
 
 
