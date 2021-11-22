@@ -28,7 +28,12 @@
 
 ## Grafica de velocidad Iteración 1
 
-## Reflexión Estimación
+## Reflexión Estimación Iteración 1
+
+Como equipo dentro del inceptión definimos como historia de usuario base la creación de un componente que tuviera desarrollo tanto a nivel visual con activities, view-models, repository y provider ara hacer llamados GET a una API Rest más test unitarios y E2E p, con un total de 5 Story Points.
+Sin embargo no tuvimos en cuenta la curva de aprendizaje que nos llevo las tecnologias despues del refactor a jetpack compose, ya que tanto la implementación funcional como los test cambian a la hora de escribirlos.
+Al ser la 1 iteración nos dimos cuenta que el esfuerzo se sobre-estimo y durante la ejecución de la misma fuimos adquiriendo mayor experticia ante los errores y soluciones que agregábamos.
+Por lo cual en base a lo anterior hubiera sido más exacto estimar la HU base con 8 SP, pero para posteriores iteraciones en 5SP.
 
 ## Micro-Optimizaciones
 
