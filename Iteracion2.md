@@ -59,11 +59,13 @@ Desde la integración de Jetpack Compose al proyecto, se aprovecha el uso de cor
 ### Descargar el installer VinilosAppV1.APK <img src="https://user-images.githubusercontent.com/78576562/140658642-2e8f14a8-6edb-43ae-940c-71fdcab36017.png"  width="30" height="30" /> [Aqui](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/releases/tag/1.2.0)
 
 
+<img src="https://user-images.githubusercontent.com/78576562/142801065-8cd011c8-7cce-49ad-887f-22782849f866.png"  width="250"  />
+<img src="https://user-images.githubusercontent.com/78576562/142801074-b6c2f1f0-22c8-4fd5-b66c-9d6adda3b825.png"  width="250"  />
+<img src="https://user-images.githubusercontent.com/78576562/142801076-de73a81d-3b91-43c1-af46-1d0db3a57fc8.png"  width="250" />
+<img src="https://user-images.githubusercontent.com/78576562/142801078-f8e83616-4098-4670-952d-c267ad8f7741.png"  width="250" />
+<img src="https://user-images.githubusercontent.com/78576562/142801079-b2c0d635-fb9b-4fcd-9445-18c9e63dc824.png"  width="250" />
 
-<img src="https://user-images.githubusercontent.com/78576562/142799556-0f210c1e-d23c-4a45-a918-9415cea048d6.png"  width="250"  />
-<img src="https://user-images.githubusercontent.com/78576562/142799558-e6a27045-7e09-4a1a-a018-fdbd020ff54d.png"  width="250"  />
-<img src="https://user-images.githubusercontent.com/78576562/140656427-659ef27c-9f26-4dc4-abb4-2aec1649c3e1.png"  width="250" />
-<img src="https://user-images.githubusercontent.com/78576562/142799560-91c46a24-9a29-4d87-a3df-9956c44b4f7c.png"  width="250" />
+
 
 
 
