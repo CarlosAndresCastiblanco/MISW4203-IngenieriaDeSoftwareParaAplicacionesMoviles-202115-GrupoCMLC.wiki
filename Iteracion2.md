@@ -29,7 +29,8 @@
 
 ## Grafica de velocidad Iteración 1
 
-[BurdownChart1](https://user-images.githubusercontent.com/78576562/142790226-dc6ac2e1-e0d7-40a6-b189-fc149832cec7.png)
+<img src="https://user-images.githubusercontent.com/78576562/142790226-dc6ac2e1-e0d7-40a6-b189-fc149832cec7.png"  width="500" />
+
 
 ## Reflexión Estimación Iteración 1
 
