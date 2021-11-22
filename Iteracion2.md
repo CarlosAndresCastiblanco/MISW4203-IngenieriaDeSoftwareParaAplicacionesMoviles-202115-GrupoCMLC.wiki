@@ -48,6 +48,8 @@ En el branch [feature/micro-optimizations](https://github.com/CarlosAndresCastib
 
 ## Buenas prácticas para evitar ANR's
 
+Desde la integración de Jetpack Compose al proyecto, se aprovecha el uso de corrutinas, el cual ha permitido evitar la generación de ANR's, para mayor información compartimos este [enlance](https://developer.android.com/jetpack/compose/kotlin#coroutines)
+
 ## Reporte de perfilamiento
 
 [Reporte-Profiling]()
