@@ -46,7 +46,7 @@ En el branch [feature/micro-optimizations](https://github.com/CarlosAndresCastib
 
 ## Buenas prácticas para el consumo de memoria.
 
-Por medio de la clase (AlbumCache)[https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/blob/74da51c11c152e7ad665876e04b229fa57b379a7/app/src/main/java/com/uniandes/vinilos/provider/AlbumCache.kt], se controla la persistencia de objetos tipo Album para evitar hacer nuevos llamados HTTP al api.
+Por medio de la clase [AlbumCache](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/blob/74da51c11c152e7ad665876e04b229fa57b379a7/app/src/main/java/com/uniandes/vinilos/provider/AlbumCache.kt), se controla la persistencia de objetos tipo Album para evitar hacer nuevos llamados HTTP al api.
 
 De esta manera en el [Repositorio de Albumes](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/blob/74da51c11c152e7ad665876e04b229fa57b379a7/app/src/main/java/com/uniandes/vinilos/repository/AlbumsRepository.kt) se hace uso de esta clase para guardar la info ya obtenida, y al momento de querer volver a utilizarla, se muestra la información cacheada.
 
