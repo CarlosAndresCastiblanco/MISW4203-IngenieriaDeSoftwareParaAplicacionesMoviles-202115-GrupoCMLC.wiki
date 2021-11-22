@@ -56,7 +56,7 @@ Desde la integración de Jetpack Compose al proyecto, se aprovecha el uso de cor
 
 ## Reporte de perfilamiento
 
-[Reporte-Profiling]()
+[Reporte-Profiling](https://uniandes-my.sharepoint.com/:w:/g/personal/l_castillo1_uniandes_edu_co/EXoTQHPWEjJJmB4VW2zf9hsBSu1bhbV2gT5TgY01NugySQ?e=GDgB20)
 
 ## Vinilos App Installer (APK)
 
