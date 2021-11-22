@@ -49,7 +49,7 @@ En el branch [feature/micro-optimizations](https://github.com/CarlosAndresCastib
 
 ## Vinilos App Installer (APK)
 
-### Descargar el installer VinilosAppV1.APK <img src="https://user-images.githubusercontent.com/78576562/140658642-2e8f14a8-6edb-43ae-940c-71fdcab36017.png"  width="30" height="30" /> [Aqui](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/raw/feature/refactorJetpack/app/release/app-release.apk)
+### Descargar el installer VinilosAppV1.APK <img src="https://user-images.githubusercontent.com/78576562/140658642-2e8f14a8-6edb-43ae-940c-71fdcab36017.png"  width="30" height="30" /> [Aqui](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/releases/tag/1.2.0)
 
 
 <img src="https://user-images.githubusercontent.com/78576562/140656425-13acc4f5-0115-491f-995a-6063a9317c4e.png"  width="250"  />
