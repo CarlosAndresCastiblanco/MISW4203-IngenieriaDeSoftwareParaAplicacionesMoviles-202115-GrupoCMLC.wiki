@@ -28,6 +28,8 @@
 
 ## Grafica de velocidad Iteración 1
 
+[BurdownChart1](https://user-images.githubusercontent.com/78576562/142790226-dc6ac2e1-e0d7-40a6-b189-fc149832cec7.png)
+
 ## Reflexión Estimación Iteración 1
 
 Como equipo dentro del inceptión definimos como historia de usuario base la creación de un componente que tuviera desarrollo tanto a nivel visual con activities, view-models, repository y provider ara hacer llamados GET a una API Rest más test unitarios y E2E p, con un total de 5 Story Points.
