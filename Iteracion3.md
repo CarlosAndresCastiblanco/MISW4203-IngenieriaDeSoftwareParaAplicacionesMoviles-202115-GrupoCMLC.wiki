@@ -31,7 +31,7 @@
 <img src="https://user-images.githubusercontent.com/78576562/143789918-a0d44e69-d5cc-4d26-998d-55f6a00d0cec.png"  width="700" />
 
 
-## Reflexión Estimación Iteración 1
+## Reflexión Estimación Iteración 2
 
 De acuerdo al analisis previo para la reflexión sobre la estimación de la iteración 1 donde observamos una curva de aprendizaje un poco más lenta de lo esperads, pero teniendo la claridad de que en esta misma 1er iteración tuvimos la ganancia de temas técnicos respetamos los puntos de historia base para esta iteración 2, donde vimos un muy buen desemepeño hasta mitad de sprint donde el avance se vio un poco lento pero al finalizar se completaron el total de puntos de historia, esto quiere decir que la estimación para la iteración 2 fue satisfactoria, en base a lo aprendido en la iteración 1, donde la falla prinicipal fue tomar unos puntos de historia base para el equipo donde no había experiencia en el desarrollo. en adelante el equipo puede seguir trabajando en base a esto para estimar de forma exitosa.
 
