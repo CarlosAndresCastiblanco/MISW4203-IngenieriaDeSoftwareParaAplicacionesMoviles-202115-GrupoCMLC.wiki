@@ -26,17 +26,14 @@
 
 <img src="https://user-images.githubusercontent.com/78576562/140654825-972a09e1-cb86-400a-9e3d-f7009b51762e.png"  width="500" />
 
-## Grafica de velocidad Iteración 1
+## Grafica de velocidad Iteración 2
 
-<img src="https://user-images.githubusercontent.com/78576562/142790226-dc6ac2e1-e0d7-40a6-b189-fc149832cec7.png"  width="700" />
+<img src="https://user-images.githubusercontent.com/78576562/143789918-a0d44e69-d5cc-4d26-998d-55f6a00d0cec.png"  width="700" />
 
 
 ## Reflexión Estimación Iteración 1
 
-Como equipo dentro del inceptión definimos como historia de usuario base la creación de un componente que tuviera desarrollo tanto a nivel visual con activities, view-models, repository y provider ara hacer llamados GET a una API Rest más test unitarios y E2E p, con un total de 5 Story Points.
-Sin embargo no tuvimos en cuenta la curva de aprendizaje que nos llevo las tecnologias despues del refactor a jetpack compose, ya que tanto la implementación funcional como los test cambian a la hora de escribirlos.
-Al ser la 1 iteración nos dimos cuenta que el esfuerzo se sobre-estimo y durante la ejecución de la misma fuimos adquiriendo mayor experticia ante los errores y soluciones que agregábamos.
-Por lo cual en base a lo anterior hubiera sido más exacto estimar la HU base con 8 SP, pero para posteriores iteraciones en 5SP.
+De acuerdo al analisis previo para la reflexión sobre la estimación de la iteración 1 donde observamos una curva de aprendizaje un poco más lenta de lo esperads, pero teniendo la claridad de que en esta misma 1er iteración tuvimos la ganancia de temas técnicos respetamos los puntos de historia base para esta iteración 2, donde vimos un muy buen desemepeño hasta mitad de sprint donde el avance se vio un poco lento pero al finalizar se completaron el total de puntos de historia, esto quiere decir que la estimación para la iteración 2 fue satisfactoria, en base a lo aprendido en la iteración 1, donde la falla prinicipal fue tomar unos puntos de historia base para el equipo donde no había experiencia en el desarrollo. en adelante el equipo puede seguir trabajando en base a esto para estimar de forma exitosa.
 
 ## Micro-Optimizaciones
 
