@@ -18,9 +18,9 @@
 ###  <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/l_castillo1_uniandes_edu_co/EbgFSmLbWoxOjdXzv3kMKvEBkcUi_cYpDZiwH3dBljSiMQ?e=HrgP67" target="_blank">Video Ejecución Pruebas e2e</a> (Pendiente Completar Pruebas E2E para Iteración 3)
 ## Diseño arquitectónico
 
-#### Diagrama de arquitectura componentes aplicación vinilos
+#### Diagrama de arquitectura componentes aplicación vinilos (Actualización HU03 Y HU09)
 
-<img src="https://user-images.githubusercontent.com/78576562/142772378-a7fe1d94-e9bc-4d1a-9756-ceedee50e549.jpg"  width="500" />
+<img src="https://user-images.githubusercontent.com/78576562/143789727-99231dc6-ecac-4279-a0a5-879bd38bf5c6.jpg"  width="500" />
 
 #### Diagrama de arquitectura componentes jetpack/android
 
