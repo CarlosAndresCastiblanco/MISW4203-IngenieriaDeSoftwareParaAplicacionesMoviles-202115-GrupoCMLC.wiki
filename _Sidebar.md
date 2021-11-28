@@ -30,7 +30,7 @@
 * [Retrospectiva](Retro2)
 -----------
 ## Sprint 3
-* [Acta de Reunión Semana 7](Acta5)
+* [Acta de Reunión Semana 7](Acta7)
 * [Planning](Plan3)
 * [Estrategia de Pruebas](Pruebas3)
 * [Review](Rev3)
