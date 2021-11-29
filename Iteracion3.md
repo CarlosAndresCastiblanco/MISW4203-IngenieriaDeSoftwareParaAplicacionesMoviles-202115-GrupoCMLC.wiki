@@ -13,7 +13,7 @@
 ### <a href="https://uniandes-my.sharepoint.com/:w:/g/personal/ma_duran13_uniandes_edu_co/EfKe97tutlpBk4S5yzbHqrEBLhRk8H4tx8VelIQgeUkRow?e=PiRviL" target="_blank">Documento de Estrategia de Pruebas</a>
 
 
-## Evidencia de Ejecución Pruebas E2E Automatizadas 
+## Evidencia de Ejecución Pruebas E2E Automatizadas + Pruebas de Accesibilidad 
 
 ###  <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/l_castillo1_uniandes_edu_co/EbgFSmLbWoxOjdXzv3kMKvEBkcUi_cYpDZiwH3dBljSiMQ?e=HrgP67" target="_blank">Video Ejecución Pruebas e2e</a> (Pendiente Completar Pruebas E2E para Iteración 3)
 ## Diseño arquitectónico
