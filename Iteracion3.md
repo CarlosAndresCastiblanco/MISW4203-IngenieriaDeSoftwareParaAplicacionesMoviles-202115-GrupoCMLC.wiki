@@ -20,7 +20,7 @@
 
 ## Evidencia de Ejecución Pruebas de Accesibilidad
 
-###  <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/l_castillo1_uniandes_edu_co/EbgFSmLbWoxOjdXzv3kMKvEBkcUi_cYpDZiwH3dBljSiMQ?e=HrgP67" target="_blank">Video Ejecución Pruebas de Accesibilidad</a> 
+###  <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/l_castillo1_uniandes_edu_co/EYBpGQIO5hRKjWdBeXQ26ioBFIzwohfI1wfIiSmGVPQ-YA?e=tBdRlb" target="_blank">Video Ejecución Pruebas de Accesibilidad</a> 
 
 ## Diseño arquitectónico
 
