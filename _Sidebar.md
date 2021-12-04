@@ -3,7 +3,7 @@
 ## Entregas
 * [Entrega Iteración 1](Iteracion1)
 * [Entrega Iteración 2](Iteracion2)
-* [Avance Entrega Iteración 3](Iteracion3)
+* [Entrega Iteración 3](Iteracion3)
 ----------
 ## Inception
 * [Acta de Reunión Semana 1](Acta1)
@@ -32,6 +32,7 @@
 -----------
 ## Sprint 3
 * [Acta de Reunión Semana 7](Acta7)
+* [Acta de Reunión Semana 8](Acta8)
 * [Planning](Plan3)
 * [Estrategia de Pruebas](Pruebas3)
 * [Review](Rev3)
