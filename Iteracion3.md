@@ -1,6 +1,7 @@
 # Entrega iteración 3
 
 - [Acta de Reunión Semana 7](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/wiki/Acta7)
+- [Acta de Reunión Semana 8](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/wiki/Acta7)
 
 ## Historias de usuario seleccionadas:
 
