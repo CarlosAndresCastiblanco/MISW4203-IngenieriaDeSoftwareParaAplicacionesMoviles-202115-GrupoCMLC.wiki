@@ -25,7 +25,7 @@
 
 ## Diseño arquitectónico
 
-#### Diagrama de arquitectura componentes aplicación vinilos (Actualización HU03 Y HU09)
+#### Diagrama de arquitectura componentes aplicación vinilos (MVP con las 8 HU)
 
 <img src="https://user-images.githubusercontent.com/78576562/143789727-99231dc6-ecac-4279-a0a5-879bd38bf5c6.jpg"  width="500" />
 
