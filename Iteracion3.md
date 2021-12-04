@@ -27,7 +27,7 @@
 
 #### Diagrama de arquitectura componentes aplicación vinilos (MVP con las 8 HU)
 
-<img src="https://user-images.githubusercontent.com/78576562/144719471-e0513f4c-8dcf-4af4-8123-3bb06cc7b6b8.jpg"  width="500" />
+<img src="https://user-images.githubusercontent.com/78576562/144719471-e0513f4c-8dcf-4af4-8123-3bb06cc7b6b8.jpg"  width="700" />
 
 #### Diagrama de arquitectura componentes jetpack/android
 
