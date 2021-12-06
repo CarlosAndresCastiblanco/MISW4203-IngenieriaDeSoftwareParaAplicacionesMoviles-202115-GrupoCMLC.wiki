@@ -71,9 +71,9 @@ Desde la integración de Jetpack Compose al proyecto, se aprovecha el uso de cor
 ## [Reporte-Profiling](https://uniandes-my.sharepoint.com/:w:/g/personal/l_castillo1_uniandes_edu_co/EXoTQHPWEjJJmB4VW2zf9hsBSu1bhbV2gT5TgY01NugySQ?e=GDgB20)
 
 
-## Vinilos App Installer (APK)
+## Vinilos App Installer/Release final (APK)
 
-### Descargar el installer VinilosAppV1.APK <img src="https://user-images.githubusercontent.com/78576562/140658642-2e8f14a8-6edb-43ae-940c-71fdcab36017.png"  width="30" height="30" /> [Aqui](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/releases/tag/1.2.1)
+### Descargar el installer VinilosAppV1.APK <img src="https://user-images.githubusercontent.com/78576562/140658642-2e8f14a8-6edb-43ae-940c-71fdcab36017.png"  width="30" height="30" /> [Aqui](https://github.com/CarlosAndresCastiblanco/MISW4203-IngenieriaDeSoftwareParaAplicacionesMoviles-202115-GrupoCMLC/releases/tag/1.3.0)
 
 
 <img src="https://user-images.githubusercontent.com/78576562/142801065-8cd011c8-7cce-49ad-887f-22782849f866.png"  width="250"  />
