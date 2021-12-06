@@ -19,9 +19,18 @@
 
 ###  <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/l_castillo1_uniandes_edu_co/EbgFSmLbWoxOjdXzv3kMKvEBkcUi_cYpDZiwH3dBljSiMQ?e=HrgP67" target="_blank">Video Ejecución Pruebas E2E MVP con 8 HU</a>
 
-## Evidencia de Ejecución Pruebas de Accesibilidad
+## Evidencia de Ejecución Pruebas de Accesibilidad y Usabilidad
 
 ###  <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/l_castillo1_uniandes_edu_co/EYBpGQIO5hRKjWdBeXQ26ioBFIzwohfI1wfIiSmGVPQ-YA?e=tBdRlb" target="_blank">Video Ejecución Pruebas de Accesibilidad</a> 
+
+Desde la ejecución de código estático del IDE IntelliJ y la herramienta LINT, observamos que para la sección de usabilidad nos sugiera hacer 3 sugerencias relevante al icono de la aplicación, respecto al redondeo y la densidad independiente. 
+
+![Lint](https://user-images.githubusercontent.com/78576562/144772766-badfd80c-20a2-4e99-9863-8a6dd7536636.png)
+
+En pruebas de accesibilidad desde la App “Test Accessibility” no se encontraron sugerencias de accesibilidad.
+
+![AccesibilityScanner](https://user-images.githubusercontent.com/78576562/144774553-cdd60634-d400-43b5-9ce5-a5ba2d5d1ddd.png)
+ 
 
 ## Diseño arquitectónico
 
@@ -61,9 +70,6 @@ Desde la integración de Jetpack Compose al proyecto, se aprovecha el uso de cor
 
 ## [Reporte-Profiling](https://uniandes-my.sharepoint.com/:w:/g/personal/l_castillo1_uniandes_edu_co/EXoTQHPWEjJJmB4VW2zf9hsBSu1bhbV2gT5TgY01NugySQ?e=GDgB20)
 
-## Reporte de Accesibilidad
-
-## [Reporte-Profiling](https://uniandes-my.sharepoint.com/:w:/g/personal/l_castillo1_uniandes_edu_co/EXoTQHPWEjJJmB4VW2zf9hsBSu1bhbV2gT5TgY01NugySQ?e=GDgB20)
 
 ## Vinilos App Installer (APK)
 
